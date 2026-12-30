@@ -45,7 +45,10 @@
 	"triggers": { "crons": ["* * * * *"] },
 	"workers_dev": false,
 	"preview_urls": false,
+	// Une route, pas un domaine personnalisé (`custom_domain`) : celui-ci fait émettre par Cloudflare un
+	// certificat au nom du site, inscrit dans les registres publics à chaque renouvellement. Par la route,
+	// c'est le certificat wildcard de la zone (*.dekermadec.net) qui sert. Ne pas remettre `custom_domain`.
 	"routes": [
-		{ "pattern": "crazybrain.dekermadec.net", "custom_domain": true }
+		{ "pattern": "crazybrain.dekermadec.net/*", "zone_name": "dekermadec.net" }
 	]
 }
