@@ -17,7 +17,8 @@ taille d'un téléphone (consigne d'Adrien du 05/11 : « tu fais du test auto et
 même »). Adrien n'intervient que pour ce qu'aucun test ne peut faire à sa place (un réglage de son
 compte claude.ai, par exemple). La configuration du compte Cloudflare (Access, pare-feu,
 DNS, Email Routing) vit en code dans un autre dépôt, géré par le projet « Cloudflare » : quand une
-tâche en a besoin, elle le dit (« Il faut du projet Cloudflare »), et Adrien fait la demande là-bas.
+tâche en a besoin, elle le dit (« Il faut du projet Cloudflare »), et le coordinateur propose d'y
+envoyer la demande lui-même, après accord d'Adrien.
 
 ## Vue d'ensemble
 
